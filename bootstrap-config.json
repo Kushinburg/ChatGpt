@@ -1,0 +1,6 @@
+{
+  "zipUrl": "",
+  "installRoot": "%LOCALAPPDATA%\\IndependentStoreFinder",
+  "updatePolicy": "refresh",
+  "nodePackageId": "OpenJS.NodeJS.LTS"
+}
